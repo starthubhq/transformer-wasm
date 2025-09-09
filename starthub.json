@@ -1,0 +1,36 @@
+{
+  "name": "transformer",
+  "version": "0.0.1",
+  "entry": "build/transformer.wasm",
+  "abi": "starthub.v1",
+  "encoding": "json",
+  "permissions": [],
+  "inputs": [
+    {
+      "name": "input",
+      "type": "object",
+      "required": true,
+      "description": "The source object to transform"
+    },
+    {
+      "name": "outputTemplate",
+      "type": "object",
+      "required": true,
+      "description": "TypeScript object defining the output structure (not JSON string)"
+    },
+    {
+      "name": "mappings",
+      "type": "array",
+      "required": true,
+      "description": "Array of field mappings with fromPath, toPath, and type"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "object",
+      "type": "object",
+      "description": "The transformed result object"
+    }
+  ],
+  "wirings": []
+}

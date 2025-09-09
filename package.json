@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "assemblyscript": "^0.28.4",
+    "json-as": "^1.1.20"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "build": "npx asc assembly/index.ts --config asconfig.json --target release -o build/transformer.wasm --bindings esm",
+    "test": "node test.js"
+  }
+}
